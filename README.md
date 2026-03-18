@@ -34,4 +34,3 @@ This recommendation is however based on Collaborative filtering which uses easil
     * SVD++
 
 Code: <a href="https://github.com/vishwastiwarig/Recommendation-System/blob/main/Collaborative%20Filtering%20recommender%20model.ipynb">Collaborative Filtering recommender model.ipynb</a>
-
